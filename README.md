@@ -1,34 +1,27 @@
-### Hi, I'm Kareem
+# Kareem Mahmoud
 
-Third-year Artificial Intelligence student at Zagazig National University, Egypt.
-I work on data analysis and machine learning, and I like small projects where the
-question is clear and the numbers can be checked.
+**Junior data analyst — Python, SQL, pandas.** Third-year AI student in Cairo, looking for a junior data analyst or AI/ML role.
 
-**Data projects**
+I take one public dataset, ask one question of it, and report the answer in numbers you can check. Each project below runs end to end with `pip install -r requirements.txt`.
 
-- [egyptian-premier-league-stats](https://github.com/Kareem-mahmoud-A/egyptian-premier-league-stats) -
-  pandas and matplotlib on 153 Egyptian Premier League matches: rebuilding the league
-  table from the results, then measuring how much home advantage is really worth.
-- [egyptian-premier-league-sql](https://github.com/Kareem-mahmoud-A/egyptian-premier-league-sql) -
-  the same season loaded into SQLite, with ten queries written to answer ten questions.
-- [online-retail-customer-value](https://github.com/Kareem-mahmoud-A/online-retail-customer-value) -
-  a year of invoices from a UK online retailer: how concentrated the revenue is, and which
-  big accounts went quiet.
-- [nyc-311-response-times](https://github.com/Kareem-mahmoud-A/nyc-311-response-times) -
-  one week of New York 311 requests: how long the city takes to close a complaint, by type
-  and by borough.
-- [cairo-air-quality](https://github.com/Kareem-mahmoud-A/cairo-air-quality) -
-  a year of hourly pollution data for Cairo, used to test whether the city's air follows
-  the traffic clock.
+[Portfolio](https://kareem-mahmoud-a.github.io) · [LinkedIn](https://www.linkedin.com/in/kareem-mahmoud-14833533b) · [kareemalzouhary@gmail.com](mailto:kareemalzouhary@gmail.com)
 
-**Other things I have built**
+## Data projects
 
-- [ZELL](https://github.com/Kareem-mahmoud-A/ZELL) - a fashion e-commerce platform:
-  Next.js and TypeScript in a monorepo with Firebase functions, shared domain types and
-  Firestore security rules.
+| Project | Question | What it found |
+| --- | --- | --- |
+| [online-retail-customer-value](https://github.com/Kareem-mahmoud-A/online-retail-customer-value) | Who carries the revenue? | The top 10% of customers hold 61% of it, and 235 large accounts had gone quiet |
+| [nyc-311-response-times](https://github.com/Kareem-mahmoud-A/nyc-311-response-times) | How long does the city take to close a complaint? | Median 0.5 days across 94,801 requests; unsanitary conditions 19.5 days |
+| [egyptian-premier-league-stats](https://github.com/Kareem-mahmoud-A/egyptian-premier-league-stats) | What is home advantage worth? | 1.42 points per game at home against 1.27 away, from 153 matches |
+| [egyptian-premier-league-sql](https://github.com/Kareem-mahmoud-A/egyptian-premier-league-sql) | Can the league table be rebuilt from the results? | Ten queries on SQLite, from a CTE rebuild of the table to clean sheets |
+| [cairo-air-quality](https://github.com/Kareem-mahmoud-A/cairo-air-quality) | Does Cairo breathe on a traffic clock? | 346 of 365 days above the WHO dust guideline; NO2 follows the working week |
 
-**What I work with**
+Each repository's README gives the data source, the exact numbers it produces, and what the code does line by line.
 
-Python (pandas, NumPy, matplotlib) · SQL · Power BI · some TypeScript and React
+## Tools
 
-Reach me at kareemalzouhary@gmail.com
+Python (pandas, NumPy, matplotlib) · SQL (SQLite, MySQL) · Power BI · Excel · scikit-learn and PyTorch from coursework.
+
+## Also built
+
+ZELL, a fashion e-commerce platform in Next.js, TypeScript and Firebase. A chest X-ray pneumonia classifier with DenseNet121 (84.94% test accuracy). A plant disease CNN written from scratch in PyTorch.
