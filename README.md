@@ -27,6 +27,7 @@ Each of these compares a strong model against a plain baseline on the same held-
 | [Bank term-deposit propensity](https://github.com/Kareem-mahmoud-A/bank-term-deposit-propensity) | Who should the bank call first? | Calling the top 10% the model ranks brings 66% conversions against 32% for random dialling; the `duration` column had to be dropped because it leaks the outcome |
 | [Intrusion detection (NSL-KDD)](https://github.com/Kareem-mahmoud-A/nsl-kdd-intrusion-detection) | What catches attacks at a 1% false-alarm budget? | An isolation forest trained only on normal traffic catches 54% of attacks at 1% false positives, against 38% for supervised LightGBM on attack types it never saw |
 | [Cairo PM2.5 forecast](https://github.com/Kareem-mahmoud-A/cairo-pm25-forecast) | Can tomorrow's dust be forecast? | A GRU beats "tomorrow looks like today" by only 3% over 8,760 test hours (MAE 6.38 against 6.59 µg/m³), and loses to it in autumn |
+| [Waste classification (TrashNet)](https://github.com/Kareem-mahmoud-A/trashnet-waste-classifier) | Which bin does this belong in? | A CNN trained from scratch gets 68.4% of 380 held-out photos right (macro-F1 0.672) against 47.9% for a pixel baseline, and over-flags "trash": 0.90 recall, 0.38 precision |
 
 Each repository's README gives the data source, the exact numbers it produces, and what the code does line by line.
 
