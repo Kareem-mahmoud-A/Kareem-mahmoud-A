@@ -10,6 +10,7 @@ I take one public dataset, ask one question of it, and report the answer in numb
 
 | Project | Question | What it found |
 | --- | --- | --- |
+| [Greater Cairo apartment prices](https://github.com/Kareem-mahmoud-A/egyptian-housing-market) | What does a square metre cost in Cairo? | Median 49,383 EGP/m² across 6,937 listings; compounds ask 22% more, new cities 38% more |
 | [Online retail customer value](https://github.com/Kareem-mahmoud-A/online-retail-customer-value) | Who carries the revenue? | The top 10% of customers hold 61% of it, and 235 large accounts had gone quiet |
 | [NYC 311 response times](https://github.com/Kareem-mahmoud-A/nyc-311-response-times) | How long does the city take to close a complaint? | Median 0.5 days across 94,801 requests; unsanitary conditions 19.5 days |
 | [Egyptian Premier League: home advantage](https://github.com/Kareem-mahmoud-A/egyptian-premier-league-stats) | What is home advantage worth? | 1.42 points per game at home against 1.27 away, from 153 matches |
