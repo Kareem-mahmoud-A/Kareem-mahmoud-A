@@ -10,11 +10,11 @@ I take one public dataset, ask one question of it, and report the answer in numb
 
 | Project | Question | What it found |
 | --- | --- | --- |
-| [online-retail-customer-value](https://github.com/Kareem-mahmoud-A/online-retail-customer-value) | Who carries the revenue? | The top 10% of customers hold 61% of it, and 235 large accounts had gone quiet |
-| [nyc-311-response-times](https://github.com/Kareem-mahmoud-A/nyc-311-response-times) | How long does the city take to close a complaint? | Median 0.5 days across 94,801 requests; unsanitary conditions 19.5 days |
-| [egyptian-premier-league-stats](https://github.com/Kareem-mahmoud-A/egyptian-premier-league-stats) | What is home advantage worth? | 1.42 points per game at home against 1.27 away, from 153 matches |
-| [egyptian-premier-league-sql](https://github.com/Kareem-mahmoud-A/egyptian-premier-league-sql) | Can the league table be rebuilt from the results? | Ten queries on SQLite, from a CTE rebuild of the table to clean sheets |
-| [cairo-air-quality](https://github.com/Kareem-mahmoud-A/cairo-air-quality) | Does Cairo breathe on a traffic clock? | 346 of 365 days above the WHO dust guideline; NO2 follows the working week |
+| [Online retail customer value](https://github.com/Kareem-mahmoud-A/online-retail-customer-value) | Who carries the revenue? | The top 10% of customers hold 61% of it, and 235 large accounts had gone quiet |
+| [NYC 311 response times](https://github.com/Kareem-mahmoud-A/nyc-311-response-times) | How long does the city take to close a complaint? | Median 0.5 days across 94,801 requests; unsanitary conditions 19.5 days |
+| [Egyptian Premier League: home advantage](https://github.com/Kareem-mahmoud-A/egyptian-premier-league-stats) | What is home advantage worth? | 1.42 points per game at home against 1.27 away, from 153 matches |
+| [The same season, in SQL](https://github.com/Kareem-mahmoud-A/egyptian-premier-league-sql) | Can the league table be rebuilt from the results? | Ten queries on SQLite, from a CTE rebuild of the table to clean sheets |
+| [Cairo air quality](https://github.com/Kareem-mahmoud-A/cairo-air-quality) | Does Cairo breathe on a traffic clock? | 346 of 365 days above the WHO dust guideline; NO2 follows the working week |
 
 Each repository's README gives the data source, the exact numbers it produces, and what the code does line by line.
 
