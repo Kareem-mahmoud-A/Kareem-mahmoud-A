@@ -11,14 +11,15 @@ question is clear and the numbers can be checked.
   table from the results, then measuring how much home advantage is really worth.
 - [egyptian-premier-league-sql](https://github.com/Kareem-mahmoud-A/egyptian-premier-league-sql) -
   the same season loaded into SQLite, with ten queries written to answer ten questions.
+- [cairo-air-quality](https://github.com/Kareem-mahmoud-A/cairo-air-quality) -
+  a year of hourly pollution data for Cairo, used to test whether the city's air follows
+  the traffic clock.
 
 **Other things I have built**
 
 - [ZELL](https://github.com/Kareem-mahmoud-A/ZELL) - a fashion e-commerce platform:
   Next.js and TypeScript in a monorepo with Firebase functions, shared domain types and
   Firestore security rules.
-- [mushref-system11](https://github.com/Kareem-mahmoud-A/mushref-system11) - a university
-  attendance system: Flask and MySQL, with NFC card check-in and a dashboard for doctors.
 
 **What I work with**
 
