@@ -17,6 +17,17 @@ I take one public dataset, ask one question of it, and report the answer in numb
 | [The same season, in SQL](https://github.com/Kareem-mahmoud-A/egyptian-premier-league-sql) | Can the league table be rebuilt from the results? | Ten queries on SQLite, from a CTE rebuild of the table to clean sheets |
 | [Cairo air quality](https://github.com/Kareem-mahmoud-A/cairo-air-quality) | Does Cairo breathe on a traffic clock? | 346 of 365 days above the WHO dust guideline; NO2 follows the working week |
 
+## Machine learning projects
+
+Each of these compares a strong model against a plain baseline on the same held-out split, and reports where the strong model loses.
+
+| Project | Question | What it found |
+| --- | --- | --- |
+| [Arabic news classification (SANAD)](https://github.com/Kareem-mahmoud-A/sanad-arabic-news-classifier) | Can 141,600 Arabic articles be sorted into seven topics? | TF-IDF and a linear SVM get 95.4% of 14,160 held-out articles right, macro-F1 0.949; the fine-tuned transformer lost to it on this machine, and the README says why |
+| [Bank term-deposit propensity](https://github.com/Kareem-mahmoud-A/bank-term-deposit-propensity) | Who should the bank call first? | Calling the top 10% the model ranks brings 66% conversions against 32% for random dialling; the `duration` column had to be dropped because it leaks the outcome |
+| [Intrusion detection (NSL-KDD)](https://github.com/Kareem-mahmoud-A/nsl-kdd-intrusion-detection) | What catches attacks at a 1% false-alarm budget? | An isolation forest trained only on normal traffic catches 54% of attacks at 1% false positives, against 38% for supervised LightGBM on attack types it never saw |
+| [Cairo PM2.5 forecast](https://github.com/Kareem-mahmoud-A/cairo-pm25-forecast) | Can tomorrow's dust be forecast? | A GRU beats "tomorrow looks like today" by only 3% over 8,760 test hours (MAE 6.38 against 6.59 µg/m³), and loses to it in autumn |
+
 Each repository's README gives the data source, the exact numbers it produces, and what the code does line by line.
 
 ## Tools
