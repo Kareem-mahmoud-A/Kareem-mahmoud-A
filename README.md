@@ -23,6 +23,7 @@ Each of these compares a strong model against a plain baseline on the same held-
 
 | Project | Question | What it found |
 | --- | --- | --- |
+| [Arabic legal assistant (Egyptian law)](https://github.com/Kareem-mahmoud-A/arabic-legal-rag) | Can a legal answer cite the article instead of inventing one? | 378 in-force laws and 22,998 articles; the right article ranks first on 41% of 81 questions (56% in the top 3), and the page refuses when the topic is outside the corpus |
 | [Arabic news classification (SANAD)](https://github.com/Kareem-mahmoud-A/sanad-arabic-news-classifier) | Can 141,600 Arabic articles be sorted into seven topics? | TF-IDF and a linear SVM get 95.4% of 14,160 held-out articles right, macro-F1 0.949; the fine-tuned transformer lost to it on this machine, and the README says why |
 | [Bank term-deposit propensity](https://github.com/Kareem-mahmoud-A/bank-term-deposit-propensity) | Who should the bank call first? | Calling the top 10% the model ranks brings 66% conversions against 32% for random dialling; the `duration` column had to be dropped because it leaks the outcome |
 | [Intrusion detection (NSL-KDD)](https://github.com/Kareem-mahmoud-A/nsl-kdd-intrusion-detection) | What catches attacks at a 1% false-alarm budget? | An isolation forest trained only on normal traffic catches 54% of attacks at 1% false positives, against 38% for supervised LightGBM on attack types it never saw |
