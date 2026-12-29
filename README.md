@@ -2,7 +2,7 @@
 
 **Junior data analyst — Python, SQL, pandas.** Third-year AI student in Cairo, looking for a junior data analyst or AI/ML role.
 
-I take one public dataset, ask one question of it, and report the answer in numbers you can check. Each project below runs end to end with `pip install -r requirements.txt`.
+I take one public dataset, ask one question of it, and report the answer in numbers you can check. Each project's README states what it needs to install; most ship a `requirements.txt`.
 
 [Portfolio](https://kareem-mahmoud-a.github.io) · [LinkedIn](https://www.linkedin.com/in/kareem-mahmoud-14833533b) · [kareemalzouhary@gmail.com](mailto:kareemalzouhary@gmail.com)
 
